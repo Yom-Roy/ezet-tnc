@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ezet App – Reporting Terms</title>
+<!-- Remix Icons CDN -->
+<link href="https://cdn.jsdelivr.net/npm/remixicon/fonts/remixicon.css" rel="stylesheet">
+<style>
+  body {
+    margin: 0;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #1a1b1d;
+    color: #e4e6eb;
+    line-height: 1.6;
+  }
+  a { color: #6e35b6; text-decoration: none; }
+  a:hover { text-decoration: underline; }
+
+  .container {
+    max-width: 800px;
+    margin: 2rem auto;
+    padding: 2rem;
+    background-color: #242526;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.5);
+  }
+
+  h1 {
+    font-size: 2rem;
+    margin-bottom: 1rem;
+    color: #ffffff;
+    border-bottom: 2px solid #6e35b6;
+    padding-bottom: 0.5rem;
+  }
+
+  h2 {
+    font-size: 1.2rem;
+    margin-top: 1.5rem;
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease;
+    padding-left: 0.5rem;
+  }
+
+  .open .content {
+    max-height: 500px;
+  }
+
+  .section {
+    margin-bottom: 1rem;
+    border-left: 3px solid #6e35b6;
+    padding-left: 1rem;
+  }
+
+  .ri {
+    color: #6e35b6;
+  }
+
+  /* --------- Privacy Policy Button --------- */
+  .privacy-btn {
+    display: inline-block;
+    margin-top: 2rem;
+    padding: 0.75rem 1.5rem;
+    background: #6e35b6;
+    color: #fff;
+    border-radius: 8px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+
+  .privacy-btn:hover {
+    background: #5829a0;
+    transform: translateY(-2px);
+  }
+
+  .privacy-btn i {
+    margin-left: 0.5rem;
+    vertical-align: middle;
+  }
+
+</style>
+</head>
+<body>
+
+<div class="container">
+  <h1>Ezet App – Reporting Terms & Conditions</h1>
+
+  <div class="section open">
+    <h2 onclick="toggleSection(this)">1. Purpose of Reporting <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>Users can report workers or other users if they experience inappropriate behavior, service issues, or violations of Ezet’s policies. Reports help us maintain a safe, trustworthy platform for everyone.</p>
+    </div>
+  </div>
+
+  <div class="section open">
+    <h2 onclick="toggleSection(this)">2. Reporting Guidelines <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Only submit reports based on genuine experiences.</p>
+      <p>- Do not misuse the report feature for harassment or personal disputes.</p>
+      <p>- Include clear and accurate information to help our review team investigate.</p>
+    </div>
+  </div>
+
+  <div class="section open">
+    <h2 onclick="toggleSection(this)">3. Review Process <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- All reports are reviewed by Ezet’s support team.</p>
+      <p>- Reviews may take up to 48 hours.</p>
+      <p>- During the review, accounts may be temporarily suspended if reports indicate potential policy violations.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 onclick="toggleSection(this)">4. Consequences of Verified Reports <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Accounts may be <strong>warned</strong>, <strong>temporarily suspended</strong>, or <strong>permanently banned</strong> depending on the severity and frequency of violations.</p>
+      <p>- Verified reports affect user standing, reputation, and access to Ezet services.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 onclick="toggleSection(this)">5. Appeals <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Users can contact support if they believe an action on their account was taken in error.</p>
+      <p>- Appeals will be reviewed, but submission does not guarantee reversal of suspension or ban.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 onclick="toggleSection(this)">6. Confidentiality & Privacy <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Reported information is treated confidentially.</p>
+      <p>- Personal data is used only for investigation purposes and in accordance with Ezet’s Privacy Policy.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 onclick="toggleSection(this)">7. User Responsibility <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Misuse of the reporting system may lead to account penalties, including suspension or ban.</p>
+      <p>- Users are expected to follow all Ezet policies while submitting reports.</p>
+    </div>
+  </div>
+
+  <div class="section">
+    <h2 onclick="toggleSection(this)">8. Updates to Policy <i class="ri ri-arrow-down-s-line"></i></h2>
+    <div class="content">
+      <p>- Ezet reserves the right to modify this reporting policy at any time.</p>
+      <p>- Users will be notified of significant changes via the app.</p>
+    </div>
+  </div>
+
+  <!-- Privacy Policy Button -->
+  <a href="https://acidic-fish-d81.notion.site/Ezet-Privacy-Policy-25be2222515780f58d51cdf4f3fe50d0" 
+     target="_blank" class="privacy-btn">
+    View Ezet Privacy Policy <i style="color: white;" class="ri ri-external-link-line"></i>
+  </a>
+
+</div>
+
+<script>
+  function toggleSection(element) {
+    const section = element.parentElement;
+    section.classList.toggle('open');
+    const icon = element.querySelector('i');
+    if (section.classList.contains('open')) {
+      icon.className = 'ri ri-arrow-up-s-line';
+    } else {
+      icon.className = 'ri ri-arrow-down-s-line';
+    }
+  }
+</script>
+
+</body>
+</html>
